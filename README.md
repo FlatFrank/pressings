@@ -17,6 +17,8 @@ or, between families, an echo out with a filter in while the tempo is ridden. Ev
   - Space plays and pauses;
   - click a ring to mute it, or shift-click to solo it;
   - V records a 9:16 reel and H hides the readouts;
+  - 0 opens the help panel;
+  - on a phone, swipe sideways to move to the next style;
   - Esc, M or ◂ ATLAS goes back to the map.
 
 It is a single `index.html` with no build step. The samples load from public CDNs when the page opens.
@@ -24,8 +26,9 @@ It is a single `index.html` with no build step. The samples load from public CDN
 ## Samples and credits
 - **VCSL** (Versilian Community Sample Library, CC0): hand percussion, güiro, bombo, frame drums, strumstick, balafon, ocarina and more.
 - **Salamander Grand Piano** (Alexander Holm, CC-BY 3.0).
-- **FluidR3 GM** (Frank Wen, CC-BY 3.0), via gleitz/midi-js-soundfonts.
-- **tidal-drum-machines** (909, 808, 707, LinnDrum, MPC). No license is stated; they are credited here.
-- The TB-303 lines, 808 subs, reese and wobble basses, and the birds are synthesised in the browser.
+- **MusyngKite** and **FluidR3 GM** (Frank Wen, CC-BY 3.0), via gleitz/midi-js-soundfonts. MusyngKite plays the acoustic instruments (accordion, guitars, basses, brass, flutes, Rhodes, strings, voices), and FluidR3 plays the synth patches.
+- **tidal-drum-machines** (909, 808, 707, LinnDrum, E-mu SP-1200, MPC60). No license is stated; they are credited here.
+- **Dirt-Samples** (TidalCycles): the bird field recordings in the cumbia styles.
+- The TB-303 lines, 808 subs, and reese and wobble basses are synthesised in the browser.
 
 See `NOTES.md` for the full design notes: the families and styles, the DJ's techniques, the screen, and the sources.

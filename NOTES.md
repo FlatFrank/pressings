@@ -46,16 +46,22 @@ visibly the same ring changing hands: during a mix both records' rhythms are dra
   section and bar in tiny type.
 - Family tabs, style name, tempo · key · place; the style row (a line slides from old to new during a mix); volume slider.
 
-## Controls
-Click a style, ↑/↓ or 1–6: mix to it · click a family or ←/→: change family · Space play/pause · click a ring: mute,
-shift-click: solo · V record a 9:16 reel · H hide readouts · 0 help.
+## Controls (current, as of v3.5)
+Atlas: hover a style for its card, click it to play. Live view: click the family or style in the trail (or L) for the list of
+every style · ↑/↓ or 1–9: mix within the family · ←/→: previous / next style on the map · a name under "Follow the thread":
+mix to it · Space play/pause · click a ring: mute, shift-click: solo · V record a 9:16 reel · H hide readouts · 0 help ·
+swipe sideways on a phone: next style · Esc, M or ◂ ATLAS: back to the map.
 
-## Samples
-VCSL (CC0) via jsDelivr: congas, güiro, bombo, rope snare, modern snare (timbal), bongos, cajón, tambourine, claves, shakers,
-woodblock, marimba, suspended cymbal · Salamander Grand Piano (Alexander Holm, CC-BY 3.0) · FluidR3 GM (Frank Wen, CC-BY 3.0):
-basses, Rhodes, nylon and electric guitar, organ, accordion, pads, pan flute · tidal-drum-machines (909, 808, LinnDrum, MPC;
-no license stated, credited). The TB-303 line is synthesised in the browser (as the 303 itself is a synth).
-All sample files verified to download and decode in a real browser (2026-10-30). Each recording is loudness-normalised on load.
+## Samples (current, as of v3.5)
+- VCSL (CC0) via jsDelivr: congas, güiro, bombo, rope snare, modern snare (timbal), bongos, cajón, tambourine, claves, shakers,
+  woodblock, marimba, suspended cymbal, frame drums, strumstick, balafon, ocarina, vibraslap, hi-hat, anvil, brake drum.
+- Salamander Grand Piano (Alexander Holm, CC-BY 3.0).
+- MusyngKite (acoustic instruments: accordion, guitars, basses, brass, flutes, Rhodes, strings, voices…) and FluidR3 GM
+  (synth patches: pads, saw, square, synth bass), both by Frank Wen (CC-BY 3.0), via gleitz/midi-js-soundfonts.
+- tidal-drum-machines: 909, 808, 707, LinnDrum, E-mu SP-1200, MPC60 (no license stated, credited).
+- Dirt-Samples (TidalCycles): bird field recordings.
+- Synthesised in the browser: TB-303 lines, 808 subs, reese and wobble basses.
+- All sample files verified to download and decode in a real browser (2026-10-30). Each recording is loudness-normalised on load.
 
 ## Sources
 - Cumbia rebajada: https://en.wikipedia.org/wiki/Cumbia_rebajada (Sonido Dueñez, Monterrey, ~76 bpm)
